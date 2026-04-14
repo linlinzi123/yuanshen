@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*允许您以特定的方式定义匹配某个区域的特定元素*/
+  }
+  
+  ::before,
+  ::after {
+    box-sizing: border-box;    /*对所有的before和after伪元素设置box*/
+  }
+  
+  a {
+    color: inherit;  /*让a元素继承颜色元素 取消默认元素*/
+    text-decoration: none; /*取消a元素的下划线*/
+  }
+  
+ body {
+    min-width: 1280px; /*设置最小宽度*/
+    font-family: 'Microsoft YaHei', 微软雅黑, 'MicrosoftJhengHei', 华文细黑,
+      STHeiti, MingLiu;
+    /* 字体抗锯齿渲染，可以让文字看上去更加平滑清晰 */
+    -webkit-font-smoothing: antialiased;
+ }

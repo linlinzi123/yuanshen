@@ -1,0 +1,111 @@
+.city-item{
+    display: block;
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+}
+.city-image{
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    object-fit: cover;
+}
+.city-heor{
+    position: absolute;
+    top: 0;
+    right: -100px;
+    height: 100%;
+    opacity: 0;
+}
+.city-model{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+.city-border{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 7px solid transparent;   /*transparent透明*/
+}
+.city-title{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../asset/title-square.png)no-repeat center; /*center背景图居中*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 36px;
+    letter-spacing: 3px;   /*字体间距*/
+}
+.city-title::after{
+    content: '';
+    position: absolute;
+    background: url(../asset/title-decoration.png);
+    width: 210px;
+    height: 10px;
+    transform: translate(0,30px);    /*根据translate的方向和距离移动变换。*/
+    opacity: 0;   /*设置透明*/ 
+}
+.city-image{
+    /* 过渡（只针对数值类属性有效，颜色,尺寸，位置等） */
+    transition: 0.5s;
+}
+.city-item:hover .city-image{
+    transform: scale(1.05);  /*图片放大*/
+}
+.city-heor{
+    transition: 0.5s;
+}
+.city-item:hover .city-heor{
+    opacity: 1;
+}
+.city-model{
+    transition:0.5s;
+}
+.city-item:hover .city-model{
+    background: rgba(0, 0, 0, 0.2);
+}
+.city-border{
+    transition: 0.5s;
+}
+.city-item:hover .city-border{
+    border-color: #fff;     /*设置白色边框鼠标移动上去显示*/
+}
+.city-title::after{
+    transition: 0.5s;
+}
+.city-item:hover .city-title::after{
+    opacity: 1;
+}
+.city-more{
+    height: 260px;
+    background: url(../asset/wait.jpg) no-repeat center;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold; /*文字加粗*/
+    letter-spacing:3px; /*文字间距*/
+    position: relative;
+}
+.city-more::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,137 @@
+.news{
+    height: 910px;
+    color: #fff;
+    background: url(../asset/news-bg.jpg) no-repeat; /*no-repeat你的背景图片不会重复*/
+    background-position: center;  /*设置图片居中*/
+    overflow: hidden; /*把内容区域超出来的部分隐藏*/
+}
+.news-title{
+    height: 66px;
+    font-size: 50px;
+    margin-top: 183px;
+    margin-bottom: 60px;
+    line-height: 66px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.news-title span{
+    margin: 0 30px;
+}
+.news-title::before,.news-title::after{
+    content: '';
+    background: url(../asset/title-bar-left.png) no-repeat;
+    width: 322px;
+    height: 14px;
+}
+.news-title::after{
+    transform: rotate(180deg); /*转动方向*/
+}
+/* 轮播图 */
+.news-main{
+    width: 1280px;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    outline: 2px solid #fff;
+    position: relative;
+}
+.news-carousel{
+    overflow: hidden;
+    position: relative;
+}
+.news-carousel,.news-list{
+    width: 50%;
+    height: 100%;
+}
+.news-carousel-image{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: 1s;
+}
+.news-carousel-image a{
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0; /*压缩空间 默认是0*/
+}
+.news-carousel-image img{
+    width: 100%;
+    height: 100%;
+}
+.news-carousel-indicator{
+    position: absolute;
+    display: flex;
+    left: 50%;
+    bottom: 10px;
+    transform: translate(-50%,0);    /*根据x，y坐标去定位*/
+}
+.news-carousel-indicator span{
+    width: 18px;
+    height: 18px;
+    background: rgba(0,0,0,0.1);
+    margin: 0 6px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    cursor: pointer; /*鼠标样式*/
+}
+.news-carousel-indicator span.active{
+    background: #fff;
+    background-color: #fff;
+}
+.news-list{
+    padding: 0 24px;
+    background: rgba(38,18,12,0.62);
+}
+
+/* 新闻选项卡 */
+.news-tabs{
+    font-size: 18px;
+    margin-top: 35px;
+    border-bottom: 3px solid rgba(255,255,255,0.1); /*设置下边框*/
+    display: flex;
+}
+.news-tabs span{
+    padding: 0 19px;
+    padding-bottom: 12px;
+}
+.news-tabs span.active{
+    color: #ffd49f;
+    border-bottom: 3px solid;
+    margin-bottom: -3px;
+}
+.news-i{
+    font-size: 14px;
+    height: 52px;
+    padding: 0 11px;
+    line-height: 52px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid rgba(255,255,255,0.35);
+}
+.news-i-title{
+    width: 480px;
+    overflow: hidden;  /*文字溢出隐藏*/
+    white-space: nowrap; /*文字不换行*/
+    text-overflow: ellipsis; /*溢出使用省略号*/
+}
+.news-date{
+    font-size: 14px;
+    color: rgba(255,255,255,0.35);
+}
+.news-i:hover{
+    background:rgba(255, 212, 159, 0.06) ;
+}
+.news-more{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    height: 23px;
+    line-height: 23px;
+    color: rgba(255, 255, 255, 0.75);
+    background: url(../asset/plus.png) no-repeat;
+    padding-left: 30px;
+}
+.news-more:hover{
+    color: rgba(255, 212, 159, 0.75);
+}

@@ -1,0 +1,88 @@
+.header{
+    background: rgba(17,17,17,0.75);
+    color: #ccc;
+    font-size: 17px;
+    padding-left: 75px;
+    padding-right: 55px;
+    height: 66px;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    min-width: 1280px;  /*因定位设置成了固定定位，重新设置它的最小宽度*/
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+/* 头部左侧 */
+.header-left{
+    display: flex;
+    align-items: center;
+    height: 66px;
+}
+.header-music{
+    width: 30px;
+    height: 30px;
+    background: url(../asset/music.png);
+    background-size:100% 100% ;
+}
+.header-music.close{  /*音乐关闭状态*/
+    background-image: url(../asset/music-close.png);
+}
+.header-logo h1{
+    display: none;
+}
+.header-logo{
+    background: url(../asset/logo.png);
+    width: 127px;
+    height: 66px;
+    background-position: center center; /*横向居中，纵向居中*/
+    margin: 0 25px;
+}
+.header-meun{
+    display: flex;  /*弹性布局*/
+    height: 100%;
+    align-items: center;   /*项目位于容器中央*/
+    position: relative;
+}
+.header-meun a{
+    padding: 0 30px;
+    letter-spacing: 5px;  /*加或减少字符间的空白（字符间距）*/
+}
+.header-meun a.active,
+.header-meun a:hover{
+    color: #fff;
+    text-shadow: 0 0 10px #69e0ff,0 0 20px #69e0ff;;
+
+}
+.header-menu-bar{
+    position: absolute;
+    width: 40px;
+    height: 5px;
+    background: #69e0ff;
+    left: 30px;
+    top: 0;
+}
+/* 头部右侧 */
+.header-right{
+    height: 50px;
+}
+.header-right{
+    display: flex;
+}
+.header-right a{
+    display: flex;
+    align-items:center; /*拉伸*/
+    margin-left:  10px;
+}
+.header-right a img{
+    opacity: 0.6; /*透明度*/
+    margin-left:16px ;
+    width: 27px;
+    height: 27px;
+}
+.header-right a:hover{
+    color: #fff;
+}
+.header-right a:hover img{   /*当鼠标移到a元素时图片变色*/
+    opacity: 1;
+}
